@@ -37,6 +37,7 @@ Any symbols that aren't URL friendly need to be encoded, so for example a space 
 - `ab`: Whether to abbreviate or not (1 = yes, 0 = no)
 - `an`: Whether to allow negative counts (1 = yes, 0 = no)
 - `g`: Whether to show the graph (1 = yes, 0 = no)
+
 Example:
 `https://randomperson3465.github.io/livecountsedit/v4?n=MrBeast&c=123456789&mr=4000&xr=5000&g=0`
 This URL will load the username as "MrBeast" wit 123,456,789 subscribers, gaining between 4,000 and 5,000 subscribers per hour, with the graph hidden.
