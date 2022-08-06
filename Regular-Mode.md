@@ -1,6 +1,7 @@
 **Regular Mode** is the version of Livecountsedit with a single counter.
 # Links
 v4: [https://randomperson3465.github.io/livecountsedit/v4](https://randomperson3465.github.io/livecountsedit/v4)
+
 v3: [https://randomperson3465.github.io/livecountsedit/v3](https://randomperson3465.github.io/livecountsedit/v3)
 
 # v4
