@@ -40,7 +40,7 @@ Any symbols that aren't URL friendly need to be encoded, so for example a space 
 
 Example:
 `https://randomperson3465.github.io/livecountsedit/v4?n=MrBeast&c=123456789&mr=4000&xr=5000&g=0`
-This URL will load the username as "MrBeast" wit 123,456,789 subscribers, gaining between 4,000 and 5,000 subscribers per hour, with the graph hidden.
+This URL will load the username as "MrBeast" with 123,456,789 subscribers, gaining between 4,000 and 5,000 subscribers per hour, with the graph hidden.
 
 # v3
 ### Options
